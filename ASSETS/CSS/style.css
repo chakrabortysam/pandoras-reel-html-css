@@ -1,0 +1,262 @@
+.card img:hover {
+    overflow: hidden;
+    transition: 1s;
+    transform: scale(1.2);
+}
+
+.card:hover{
+        overflow: hidden;
+     img{
+        transition: 1s;
+        transform: scale(1.2);
+    }
+}
+
+.button-custom{
+    height: 50px;
+    width: 800px;
+    border: 1px solid white;
+    background-color: white;
+    text-align: center;
+    border-radius: 0px;
+    font-weight: 700;
+    color: black;
+    text-decoration: none;
+
+}
+    a{
+        color: black !important;
+    text-decoration: none !important;
+
+    }
+    .banner{
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 90vh;
+    background-size: cover;
+    background-image: url(../IMAGES/pandorareels-blg-1024x798.webp);
+}
+    .contact-box{
+        background-color: rgb(211, 9, 39);
+        height: 600px;
+        width: 450px;
+        padding: 20px;
+        margin: 20px;
+        text-align: left;
+        border-radius: 15px;
+    }
+.footer1{
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+}
+
+.banner_button {
+ display: inline-block;
+ width: 150px;
+ height: 50px;
+ border-radius: 10px;
+ border: 1px solid #461c2c;
+ position: relative;
+ overflow: hidden;
+ transition: all 0.5s ease-in;
+ z-index: 1;
+}
+
+.banner_button::before,
+.banner_button::after {
+ content: '';
+ position: absolute;
+ top: 0;
+ width: 0;
+ height: 100%;
+ transform: skew(15deg);
+ transition: all 0.5s;
+ overflow: hidden;
+ z-index: -1;
+}
+
+.banner_button::before {
+ left: -10px;
+ background: #fd912a;
+}
+
+.banner_button::after {
+ right: -10px;
+ background: #461c2c;
+}
+
+.banner_button:hover::before,
+.banner_button:hover::after {
+ width: 58%;
+}
+
+.banner_button:hover span {
+ color: #000000;
+ transition: 0.3s;
+}
+
+.banner_button span {
+ color: #000000;
+ font-size: 18px;
+ transition: all 0.3s ease-in;
+}
+.contact{
+    margin-top: 100px;
+}
+.contact-inner{
+    padding: 5px;
+    border-radius: 5px;
+    box-shadow: 0px 0px 10px -3px black;
+    margin-top: 50px;
+}
+.bg-contact-form{
+    background-image: url(../IMAGES/3.webp);
+    height: 70vh;
+    background-position: center;
+    background-size: cover;
+    border-radius: 5px;
+    padding: 30px;
+}
+
+ul{
+    padding-left: 0 !important;
+}
+.wrapper {
+  display: inline-flex;
+  list-style: none;
+  height: 120px;
+  width: 100%;
+  padding-top: 40px;
+  font-family: "Poppins", sans-serif;
+}
+
+.wrapper .icon {
+  position: relative;
+  background: #fff;
+  border-radius: 50%;
+  margin: 10px;
+  width: 50px;
+  height: 50px;
+  font-size: 18px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  transition: all 0.2s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+.wrapper .tooltip {
+  position: absolute;
+  top: 0;
+  font-size: 14px;
+  background: #fff;
+  color: #fff;
+  padding: 5px 8px;
+  border-radius: 5px;
+  box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1);
+  opacity: 0;
+  pointer-events: none;
+  transition: all 0.3s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+.wrapper .tooltip::before {
+  position: absolute;
+  content: "";
+  height: 8px;
+  width: 8px;
+  background: #fff;
+  bottom: -3px;
+  left: 50%;
+  transform: translate(-50%) rotate(45deg);
+  transition: all 0.3s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+.wrapper .icon:hover .tooltip {
+  top: -45px;
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+.wrapper .icon:hover span,
+.wrapper .icon:hover .tooltip {
+  text-shadow: 0px -1px 0px rgba(0, 0, 0, 0.1);
+}
+
+.wrapper .facebook:hover,
+.wrapper .facebook:hover .tooltip,
+.wrapper .facebook:hover .tooltip::before {
+  background: #1877f2;
+  color: #fff;
+}
+
+.wrapper .twitter:hover,
+.wrapper .twitter:hover .tooltip,
+.wrapper .twitter:hover .tooltip::before {
+  background: #1da1f2;
+  color: #fff;
+}
+
+.wrapper .instagram:hover,
+.wrapper .instagram:hover .tooltip,
+.wrapper .instagram:hover .tooltip::before {
+  background: #e4405f;
+  color: #fff;
+}
+
+.contact-from-inner{
+    padding: 30px;
+}
+
+.form-control-custom{
+    display: block;
+    width: 100%;
+    padding: .375rem .75rem;
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.5;
+    color: #212529;
+    background-color: #fff;
+    background-clip: padding-box;
+    border-bottom: 2px solid #bababa;
+    border-top: none;
+    border-left: none;
+    border-right: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    transition: border-color .15s ease-in-out, box-shadow .15s ease-in-out;
+}
+
+.submit {
+  padding: 12.5px 30px;
+  border: 0;
+  border-radius: 100px;
+  background-color: #2ba8fb;
+  color: #ffffff;
+  font-weight: Bold;
+  transition: all 0.5s;
+  -webkit-transition: all 0.5s;
+}
+
+.submit:hover {
+  background-color: #6fc5ff;
+  box-shadow: 0 0 20px #6fc5ff50;
+  transform: scale(1.1);
+}
+
+.submit:active {
+  background-color: #3d94cf;
+  transition: all 0.25s;
+  -webkit-transition: all 0.25s;
+  box-shadow: none;
+  transform: scale(0.98);
+}
